@@ -1,16 +1,20 @@
-## Hi there 👋
+# Aditya Dhadphale
 
-<!--
-**aditya-dhadphale6/aditya-dhadphale6** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack developer building production-ready web applications with the MERN stack, backed by strong Java DSA fundamentals.
 
-Here are some ideas to get you started:
+## What I do
+- **Full-stack development** — MongoDB, Express, React and Node.js, from database design to deployed UI
+- **Data structures & algorithms** — Java, topic-wise, with complexity analysis on every problem
+- **AI-powered features** — integrating LLM APIs and agents into real products
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech stack
+JavaScript · React · Node.js · Express · MongoDB · Java · REST APIs · Git & GitHub
+
+## Featured work
+- [Data Structures & Algorithms](https://github.com/aditya-dhadphale6/Data-Structures-Algorithms) — structured Java DSA: concept implementations plus LeetCode solutions by topic, brute force to optimal
+- [MERN Stack](https://github.com/aditya-dhadphale6/MERN-Stack) — full-stack learning journey, JavaScript fundamentals to production projects
+
+## Problem solving
+- LeetCode: [aditya-dhadphale](https://leetcode.com/u/aditya-dhadphale/)
+
+Open to full-stack developer opportunities.
